@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Zenith",
-  "description": "Use the Zenith CLI to prepare apps, test temporary deployments, and publish on Zenith Hosting.",
+  "description": "Use the Zenith CLI to prepare an app, test it in a temporary deployment, and submit a pinned public GitHub commit for marketplace review.",
   "markdown": {
     "instructions": [
       "Start with https://docs.zenith.hosting/content/quickstart.md. Use NO_COLOR=1 for plain CLI output in non-interactive agent sessions. Run without a TTY and supply explicit template and publishing inputs; NO_COLOR does not bypass prompts or authorization.",
